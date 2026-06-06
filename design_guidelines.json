@@ -1,0 +1,146 @@
+{
+  "theme": "light",
+  "archetype": "1_and_5_hybrid_editorial_warmth",
+  "persona_notes": "Ramyadevi is a Senior Front-End Architect. The portfolio must project calm authority, technical depth, and editorial elegance. No flashy neons, no childish illustrations. Focus on typography, layout tension, and high-quality finishes.",
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Cormorant Garamond",
+        "link": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap",
+        "classes": "font-serif tracking-tight text-[#1A1A1A]"
+      },
+      "body": {
+        "family": "Outfit",
+        "link": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&display=swap",
+        "classes": "font-sans leading-relaxed text-[#4A4A4A]"
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "link": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap",
+        "classes": "font-mono tracking-widest uppercase text-xs"
+      }
+    },
+    "hierarchy": {
+      "h1": "text-4xl md:text-5xl lg:text-6xl leading-[1.1] font-light",
+      "h2": "text-3xl md:text-4xl leading-[1.2] font-normal",
+      "h3": "text-2xl md:text-3xl leading-[1.3] font-normal",
+      "h4": "text-xl font-medium",
+      "body": "text-base md:text-lg",
+      "overline": "text-xs font-mono uppercase tracking-[0.2em] text-[#6B5A4B]"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "#F7F5F0",
+      "secondary": "#EAE7E0",
+      "card": "#FFFFFF",
+      "dark_section": "#1A1A1A"
+    },
+    "text": {
+      "primary": "#1A1A1A",
+      "secondary": "#5C5C5C",
+      "accent": "#6B5A4B",
+      "inverse": "#F7F5F0"
+    },
+    "border": {
+      "default": "#D9D4C7",
+      "light": "#EFECE6",
+      "dark": "#333333"
+    },
+    "brand": {
+      "primary": "#1A1A1A",
+      "secondary": "#4A5240",
+      "tertiary": "#8C7A6B"
+    }
+  },
+  "layout_and_spacing": {
+    "container": "w-full max-w-[1400px] mx-auto px-6 md:px-12",
+    "section_padding": "py-24 md:py-32 lg:py-40",
+    "bento_grid": "grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12",
+    "border_radius": {
+      "cards": "rounded-sm",
+      "buttons": "rounded-none",
+      "chips": "rounded-full"
+    }
+  },
+  "components": {
+    "navigation": {
+      "style": "Glassmorphism (Crystal Variant)",
+      "classes": "fixed top-0 w-full z-50 backdrop-blur-2xl bg-[#F7F5F0]/70 border-b border-white/40 shadow-sm transition-all duration-300"
+    },
+    "buttons": {
+      "primary": "bg-[#1A1A1A] text-[#F7F5F0] px-8 py-4 rounded-none hover:bg-[#4A5240] transition-colors duration-300 font-sans text-sm tracking-wide flex items-center justify-center gap-2",
+      "secondary": "bg-transparent border border-[#1A1A1A] text-[#1A1A1A] px-8 py-4 rounded-none hover:bg-[#1A1A1A] hover:text-[#F7F5F0] transition-colors duration-300 font-sans text-sm tracking-wide flex items-center justify-center gap-2"
+    },
+    "cards": {
+      "case_study": "bg-white border border-[#D9D4C7] p-8 md:p-12 shadow-[0_8px_32px_rgba(0,0,0,0.03)] hover:shadow-[0_16px_48px_rgba(0,0,0,0.06)] transition-all duration-500 rounded-sm group overflow-hidden"
+    },
+    "chips": {
+      "tech_stack": "inline-flex items-center px-4 py-1.5 border border-[#D9D4C7] text-xs font-mono tracking-widest text-[#5C5C5C] bg-[#F7F5F0] rounded-full"
+    }
+  },
+  "motion_and_interactions": {
+    "scrolling": "lenis for premium momentum scrolling",
+    "reveals": "framer-motion staggered fade-up. Initial: opacity-0, y-10. Animate: opacity-100, y-0. Transition: duration 0.8s, ease [0.22, 1, 0.36, 1]",
+    "hover_states": "Images inside case study cards scale slightly (scale-105) with long duration (duration-700) on group-hover",
+    "accessibility": "Respect prefers-reduced-motion. Ensure focus states have a 2px solid offset ring."
+  },
+  "icons": {
+    "library": "@phosphor-icons/react",
+    "weight": "regular or light for editorial feel",
+    "installation": "yarn add @phosphor-icons/react"
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://images.pexels.com/photos/20818886/pexels-photo-20818886.jpeg",
+      "description": "Subtle beige paper texture to be used as a low-opacity background overlay (mix-blend-multiply or opacity-20) to break the digital flatness."
+    },
+    "case_study_1_solera": {
+      "url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwZGFzaGJvYXJkJTIwYWJzdHJhY3QlMjB1aXxlbnwwfHx8fDE3ODA3NzEzMjB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Abstract analytical dashboard representing Solera Intelligence Center"
+    },
+    "case_study_2_chat": {
+      "url": "https://images.pexels.com/photos/27141317/pexels-photo-27141317.jpeg",
+      "description": "Futuristic clean UI overlay representing Enhanced Messaging Chat App"
+    },
+    "case_study_3_trading": {
+      "url": "https://images.unsplash.com/photo-1763718528755-4bca23f82ac3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwZGFzaGJvYXJkJTIwYWJzdHJhY3QlMjB1aXxlbnwwfHx8fDE3ODA3NzEzMjB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Minimalist financial dashboard representing State Street Trading Dashboard"
+    }
+  },
+  "content_structure": [
+    {
+      "section": "Hero",
+      "elements": ["Name: Ramyadevi Vijaykumar", "Title: Senior Front-End Architect & UI Engineering Lead", "Subtitle: 10+ Years Experience", "Chips: React/Angular, Enterprise Apps, Dashboard Design, Design Systems, Technical Leadership", "Action: View Work / Download Resume (PDF)"]
+    },
+    {
+      "section": "About Me",
+      "elements": ["Narrative text focusing on UX-focused technical leadership", "Experience summary: Solera, Accion Labs, ING Australia, State Street", "Education highlight: MSc Computer Science Coventry (Distinction + Tutor's Prize)"]
+    },
+    {
+      "section": "Case Studies",
+      "elements": [
+        "1. Solera Intelligence Center Dashboard: Problem, Approach, Impact",
+        "2. Enhanced Messaging Chat App: Challenge, UX Thinking, Final Solution",
+        "3. State Street Trading Dashboard: Problem, Solution"
+      ]
+    },
+    {
+      "section": "Expertise & Leadership",
+      "elements": ["Design Systems section: Building Consistent User Experiences", "Leadership section: Leading Cross-Functional Teams", "AI & Automation section: Forward-thinking engineering"]
+    },
+    {
+      "section": "Contact & Closing",
+      "elements": ["Closing statement: Why GOC", "Contact Form (Shadcn customized)", "Links: ramyasumi05@gmail.com, +91 8610460410, LinkedIn, GitHub, Location: Bangalore"]
+    }
+  ],
+  "technical_implementation_rules": [
+    "ALL interactive elements MUST have a data-testid attribute (e.g., data-testid='hero-resume-download')",
+    "Do NOT use raw HTML <select> or <input type='date'>. Use Shadcn customized components.",
+    "Do NOT use standard rounded cards. Adhere to the editorial sharp edge or 2px radius.",
+    "Do NOT use standard Vercel black/white generic contrast. Use the exact warm palette provided.",
+    "Use pure HTML + Tailwind for structural overlapping layouts, avoiding rigid Shadcn wrapper components for outer sections.",
+    "Add 'pointer-events-none' to background textures so they don't block interactions.",
+    "Ensure the hero header clearly distinguishes Ramyadevi as a high-level Architect, utilizing massive serif typography."
+  ]
+}
