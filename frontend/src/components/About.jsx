@@ -6,7 +6,7 @@ export default function About() {
     <section
       id="about"
       data-testid="about-section"
-      className="max-w-[900px] mx-auto py-20 md:py-28 px-6 md:px-12 lg:px-16"
+      className="max-w-[900px] mx-auto py-20 md:py-28"
     >
       <h2 className="numbered-heading">About Me</h2>
 

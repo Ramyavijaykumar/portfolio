@@ -8,7 +8,7 @@ export default function Work() {
     <section
       id="work"
       data-testid="work-section"
-      className="max-w-[1000px] mx-auto py-20 md:py-28 px-6 md:px-12 lg:px-16"
+      className="max-w-[1000px] mx-auto py-20 md:py-28"
     >
       <h2 className="numbered-heading">Some Things I&apos;ve Built</h2>
 

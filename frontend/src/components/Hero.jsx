@@ -6,7 +6,7 @@ export default function Hero() {
     <section
       id="top"
       data-testid="hero-section"
-      className="min-h-screen flex flex-col justify-center max-w-[1000px] mx-auto px-6 md:px-12 lg:px-16 pt-32 pb-20"
+      className="min-h-screen flex flex-col justify-center max-w-[1000px] mx-auto pt-32 pb-20"
     >
       <p
         className="font-mono text-green text-sm md:text-base mb-5"
@@ -17,14 +17,14 @@ export default function Hero() {
 
       <h1
         data-testid="hero-name"
-        className="text-[clamp(40px,8vw,80px)] font-bold text-lightest-slate leading-[1.1] tracking-tight"
+        className="text-[clamp(48px,9vw,90px)] font-bold text-lightest-slate leading-[1.05] tracking-tight"
       >
         {identity.name}.
       </h1>
 
       <h2
         data-testid="hero-tagline"
-        className="text-[clamp(32px,7vw,72px)] font-bold text-slate leading-[1.1] mt-3 tracking-tight"
+        className="text-[clamp(40px,8vw,80px)] font-bold text-slate leading-[1.05] mt-3 tracking-tight"
       >
         I architect enterprise UI.
       </h2>

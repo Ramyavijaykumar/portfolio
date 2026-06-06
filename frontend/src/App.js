@@ -18,7 +18,7 @@ function HomePage() {
       <SideSocials />
       <SideEmail />
 
-      <main id="content">
+      <main id="content" className="mx-auto max-w-[1600px] px-6 sm:px-12 md:px-16 lg:px-24 xl:px-[100px]">
         <Hero />
         <About />
         <Experience />

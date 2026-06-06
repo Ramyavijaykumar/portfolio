@@ -41,7 +41,7 @@ export default function Contact() {
     <section
       id="contact"
       data-testid="contact-section"
-      className="max-w-[700px] mx-auto py-20 md:py-28 px-6 md:px-12 lg:px-16 text-center"
+      className="max-w-[700px] mx-auto py-20 md:py-28 text-center"
     >
       <p className="font-mono text-green text-sm md:text-base mb-3">
         04. What&apos;s Next?

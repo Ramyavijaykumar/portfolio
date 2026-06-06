@@ -24,7 +24,7 @@ export default function Experience() {
     <section
       id="experience"
       data-testid="experience-section"
-      className="max-w-[700px] mx-auto py-20 md:py-28 px-6 md:px-12 lg:px-16"
+      className="max-w-[700px] mx-auto py-20 md:py-28"
     >
       <h2 className="numbered-heading">Where I&apos;ve Worked</h2>
 

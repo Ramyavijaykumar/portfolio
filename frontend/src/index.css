@@ -150,15 +150,19 @@ h1, h2, h3, h4 { color: var(--lightest-slate); font-weight: 600; line-height: 1.
   letter-spacing: 0.05em;
   border: 1px solid var(--green);
   border-radius: 4px;
-  transition: background 0.2s ease, transform 0.2s ease;
+  transition: background 0.25s cubic-bezier(0.645, 0.045, 0.355, 1), transform 0.25s cubic-bezier(0.645, 0.045, 0.355, 1), box-shadow 0.25s cubic-bezier(0.645, 0.045, 0.355, 1);
   cursor: pointer;
   text-decoration: none;
   line-height: 1;
+  position: relative;
 }
-.btn-primary:hover {
+.btn-primary:hover, .btn-primary:focus {
   background: var(--green-tint);
   outline: none;
+  transform: translate(-4px, -4px);
+  box-shadow: 4px 4px 0 0 var(--green);
 }
+.btn-primary:active { transform: translate(-2px, -2px); box-shadow: 2px 2px 0 0 var(--green); }
 .btn-primary-lg {
   padding: 1.25rem 1.75rem;
   font-size: 0.95rem;
