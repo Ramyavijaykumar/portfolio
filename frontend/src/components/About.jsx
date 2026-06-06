@@ -36,7 +36,7 @@ export default function About() {
           </ul>
         </div>
 
-        <div className="col-span-12 md:col-span-5 flex md:justify-end" data-testid="about-photo-wrapper">
+        <div className="col-span-12 md:col-span-5 flex items-start md:justify-end" data-testid="about-photo-wrapper">
           <div className="photo-wrapper">
             <div className="photo-inner">
               <img

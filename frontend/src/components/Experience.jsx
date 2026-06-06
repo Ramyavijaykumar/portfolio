@@ -75,9 +75,14 @@ export default function Experience() {
             {job.period}
           </p>
 
-          <p className="text-sm leading-relaxed text-slate">
-            {job.bullets.join(" ")}
-          </p>
+          <ul className="space-y-3 text-sm leading-relaxed text-slate" data-testid={`exp-bullets-${job.id}`}>
+            {job.bullets.map((b, i) => (
+              <li key={i} className="relative pl-7">
+                <span className="absolute left-0 top-[2px] text-green text-base leading-none">▹</span>
+                {b}
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
 

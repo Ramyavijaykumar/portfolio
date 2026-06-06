@@ -69,7 +69,7 @@ export default function Work() {
                     {p.description}
                   </div>
                   <ul
-                    className={`mt-4 flex flex-wrap gap-x-4 gap-y-2 font-mono text-xs text-light-slate ${
+                    className={`mt-5 flex flex-wrap gap-x-4 gap-y-2 font-mono text-xs text-light-slate ${
                       alt ? "md:justify-start" : "md:justify-end"
                     }`}
                     aria-label="Technologies used"
@@ -78,13 +78,6 @@ export default function Work() {
                       <li key={t}>{t}</li>
                     ))}
                   </ul>
-                  <div
-                    className={`mt-5 font-mono text-[11px] uppercase tracking-widest text-slate ${
-                      alt ? "md:text-left" : "md:text-right"
-                    }`}
-                  >
-                    {p.year}
-                  </div>
                 </div>
               </div>
             </li>

@@ -46,7 +46,10 @@ export const portfolioData = {
       period: "2023 — Present",
       url: "https://www.solera.com",
       bullets: [
-        "Leading delivery of multiple high-impact projects across Solera's Fleet & Compliance Solutions portfolio, balancing scalability, security and client alignment. I direct the Intelligence Center dashboard and the embedded Looker reporting that powers executive visibility, set the front-end direction for real-time products such as the Enhanced Messaging Chat App and the FedEx Tracking App, and led the SmartDrive UI uplift for design consistency and long-term maintainability. Day to day I run sprint planning, risk reviews and stakeholder demos, mentor engineers, and champion the Solera UX (SUX) design system across teams.",
+        "Lead delivery of multiple high-impact projects across Solera's Fleet & Compliance Solutions portfolio, balancing scalability, security and client alignment.",
+        "Direct the Intelligence Center dashboard and embedded Looker reporting that powers executive-level visibility across the business.",
+        "Set the front-end direction for real-time products such as the Enhanced Messaging Chat App and the FedEx Tracking App, and led the SmartDrive UI uplift for design consistency and long-term maintainability.",
+        "Run sprint planning, risk reviews and stakeholder demos, mentor engineers, and champion the Solera UX (SUX) design system across teams.",
       ],
     },
     {
@@ -66,7 +69,9 @@ export const portfolioData = {
       period: "2020",
       url: "https://www.ing.com.au",
       bullets: [
-        "Managed delivery of a React-based KYC compliance dashboard for ING Australia, adhering to the bank's architectural patterns and regulatory frameworks. I coordinated sprint planning, project tracking and technical reviews to keep delivery aligned with stakeholder expectations, and facilitated peer code reviews and architecture discussions that lifted the team's overall development quality.",
+        "Managed delivery of a React-based KYC compliance dashboard for ING Australia, adhering to the bank's architectural patterns and regulatory frameworks.",
+        "Coordinated sprint planning, project tracking and technical reviews to keep delivery aligned with stakeholder expectations.",
+        "Facilitated peer code reviews and architecture discussions that lifted the team's overall development quality.",
       ],
     },
     {
@@ -76,7 +81,9 @@ export const portfolioData = {
       period: "2016 — 2020",
       url: "https://www.ssga.com",
       bullets: [
-        "Delivered trading and risk dashboards in Angular and React for State Street Global Advisors, supporting real-time decision-making for global financial stakeholders. I led the modernisation of legacy applications, introducing reusable modules that improved performance, scalability and maintainability, and worked closely with business analysts and product owners to align technical delivery with compliance and operational requirements.",
+        "Delivered trading and risk dashboards in Angular and React for State Street Global Advisors, supporting real-time decision-making for global financial stakeholders.",
+        "Led the modernisation of legacy applications, introducing reusable modules that improved performance, scalability and maintainability.",
+        "Worked closely with business analysts and product owners to align technical delivery with compliance and operational requirements.",
       ],
     },
     {
@@ -86,7 +93,9 @@ export const portfolioData = {
       period: "2014 — 2016",
       url: "https://www.mphasis.com",
       bullets: [
-        "Developed healthcare dashboards and reporting applications for Abbott Laboratories, supporting laboratory and hospital workflows. I migrated Oracle Forms into modern, secure web UIs that improved usability for clinical and operational staff, with growing exposure to healthcare interoperability concepts such as HL7 standards and EHR / PM workflows.",
+        "Developed healthcare dashboards and reporting applications for Abbott Laboratories, supporting laboratory and hospital workflows.",
+        "Migrated Oracle Forms into modern, secure web UIs that improved usability for clinical and operational staff.",
+        "Gained early exposure to healthcare interoperability concepts including HL7 standards and EHR / PM workflows.",
       ],
     },
   ],
