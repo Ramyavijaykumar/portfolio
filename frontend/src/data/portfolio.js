@@ -46,11 +46,7 @@ export const portfolioData = {
       period: "2023 — Present",
       url: "https://www.solera.com",
       bullets: [
-        "Lead delivery of multiple high-impact projects within Fleet & Compliance Solutions, ensuring scalability, security and alignment with client expectations.",
-        "Directed the Enhanced Messaging Chat App and FedEx Tracking App — real-time apps integrating external APIs and backend systems.",
-        "Oversaw design and implementation of the Intelligence Center dashboard, including embedded Looker reporting for executive-level visibility.",
-        "Led the SmartDrive UI uplift — modernising design consistency, reusability and long-term maintainability.",
-        "Mentor engineers, run sprint planning, risk reviews and stakeholder demos; champion the Solera UX (SUX) design system across teams.",
+        "Leading delivery of multiple high-impact projects across Solera's Fleet & Compliance Solutions portfolio, balancing scalability, security and client alignment. I direct the Intelligence Center dashboard and the embedded Looker reporting that powers executive visibility, set the front-end direction for real-time products such as the Enhanced Messaging Chat App and the FedEx Tracking App, and led the SmartDrive UI uplift for design consistency and long-term maintainability. Day to day I run sprint planning, risk reviews and stakeholder demos, mentor engineers, and champion the Solera UX (SUX) design system across teams.",
       ],
     },
     {
@@ -60,10 +56,7 @@ export const portfolioData = {
       period: "2020 — 2023",
       url: "https://www.accionlabs.com",
       bullets: [
-        "Delivered healthcare analytics and integration platforms for hospital and laboratory clients, meeting performance and security standards.",
-        "Designed and managed API integrations with Java services supporting data-driven workflows across client systems.",
-        "Collaborated with healthcare stakeholders to align delivery with interoperability standards — HL7 / EHR / PM workflows.",
-        "Integrated Cypress and Selenium automated testing into CI/CD pipelines, reducing release risk and lifting QA quality.",
+        "Delivered healthcare analytics and integration platforms for hospital and laboratory clients, meeting strict performance and security standards while collaborating closely with healthcare stakeholders to align delivery with interoperability standards such as HL7, EHR and PM workflows. I designed and managed API integrations with Java services to support data-driven workflows across client systems, and embedded Cypress and Selenium automated tests into the CI/CD pipeline to materially reduce release risk and raise QA quality.",
       ],
     },
     {
@@ -73,9 +66,7 @@ export const portfolioData = {
       period: "2020",
       url: "https://www.ing.com.au",
       bullets: [
-        "Managed delivery of a React-based KYC compliance dashboard, adhering to ING's architectural patterns and regulatory frameworks.",
-        "Coordinated sprint planning, project tracking and technical reviews to keep delivery aligned with stakeholder expectations.",
-        "Facilitated peer code reviews and architecture discussions, improving overall development quality.",
+        "Managed delivery of a React-based KYC compliance dashboard for ING Australia, adhering to the bank's architectural patterns and regulatory frameworks. I coordinated sprint planning, project tracking and technical reviews to keep delivery aligned with stakeholder expectations, and facilitated peer code reviews and architecture discussions that lifted the team's overall development quality.",
       ],
     },
     {
@@ -85,9 +76,7 @@ export const portfolioData = {
       period: "2016 — 2020",
       url: "https://www.ssga.com",
       bullets: [
-        "Delivered trading and risk dashboards using Angular and React, supporting real-time decision-making for financial stakeholders.",
-        "Led modernisation of legacy applications, introducing reusable modules and improving performance, scalability and maintainability.",
-        "Coordinated with business analysts and product owners to align technical delivery with compliance and operational requirements.",
+        "Delivered trading and risk dashboards in Angular and React for State Street Global Advisors, supporting real-time decision-making for global financial stakeholders. I led the modernisation of legacy applications, introducing reusable modules that improved performance, scalability and maintainability, and worked closely with business analysts and product owners to align technical delivery with compliance and operational requirements.",
       ],
     },
     {
@@ -97,9 +86,7 @@ export const portfolioData = {
       period: "2014 — 2016",
       url: "https://www.mphasis.com",
       bullets: [
-        "Developed healthcare dashboards and reporting applications for Abbott Laboratories, supporting laboratory and hospital workflows.",
-        "Migrated Oracle Forms into modern, secure Web UIs — improving usability for clinical and operational staff.",
-        "Exposure to healthcare interoperability concepts (HL7 standards, EHR / PM workflows).",
+        "Developed healthcare dashboards and reporting applications for Abbott Laboratories, supporting laboratory and hospital workflows. I migrated Oracle Forms into modern, secure web UIs that improved usability for clinical and operational staff, with growing exposure to healthcare interoperability concepts such as HL7 standards and EHR / PM workflows.",
       ],
     },
   ],

@@ -41,7 +41,7 @@ export default function Sidebar() {
         </h1>
         <h2
           data-testid="sidebar-role"
-          className="mt-3 text-base md:text-lg font-medium text-green font-mono tracking-wide"
+          className="mt-3 text-lg md:text-xl font-medium text-light-slate"
         >
           {identity.portfolioLabel}
         </h2>

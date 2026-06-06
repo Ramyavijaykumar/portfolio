@@ -57,11 +57,9 @@ export default function Experience() {
                   </a>
                 </h3>
 
-                <ul className="mt-3 space-y-3 text-sm leading-relaxed text-slate">
-                  {job.bullets.map((b, i) => (
-                    <li key={i}>{b}</li>
-                  ))}
-                </ul>
+                <p className="mt-3 text-sm leading-relaxed text-slate">
+                  {job.bullets.join(" ")}
+                </p>
               </div>
             </div>
           </li>
