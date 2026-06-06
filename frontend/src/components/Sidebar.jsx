@@ -111,11 +111,12 @@ export default function Sidebar() {
       <div className="mt-8 lg:mt-10">
         <a
           href={identity.resumeFile}
-          download
+          target="_blank"
+          rel="noreferrer"
           data-testid="sidebar-resume"
           className="btn-primary"
         >
-          Download Resume
+          View Resume
         </a>
       </div>
     </header>

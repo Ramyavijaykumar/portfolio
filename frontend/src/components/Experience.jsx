@@ -74,7 +74,8 @@ export default function Experience() {
       <div className="mt-12">
         <a
           href={portfolioData.identity.resumeFile}
-          download
+          target="_blank"
+          rel="noreferrer"
           data-testid="experience-resume-link"
           className="inline-flex items-baseline font-medium leading-tight text-lightest-slate group"
         >
