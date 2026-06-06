@@ -56,14 +56,20 @@ export default function Contact() {
       </div>
 
       <div>
-        <p className="font-mono text-sm text-green mb-3">04. What&apos;s Next?</p>
+        <p className="font-mono text-sm text-green mb-3">04. Let&apos;s Connect</p>
         <h2 className="text-3xl md:text-4xl font-bold text-lightest-slate mb-4">
           Get In Touch
         </h2>
+        <p className="text-slate text-base leading-relaxed max-w-xl mb-4">
+          Thank you for taking the time to review my work. If you are looking for
+          a senior front-end architect or UI engineering lead to help shape your
+          next product, dashboard, or design system, I would be glad to have a
+          conversation.
+        </p>
         <p className="text-slate text-base leading-relaxed max-w-xl mb-8">
-          I&apos;m currently open to senior front-end architecture, UI engineering
-          leadership and dashboard-heavy product roles. Whether you have a
-          question, a role, or just want to say hello — my inbox is open.
+          Feel free to reach out using the details below, or send a quick note
+          through the form — I read every message personally and will respond
+          within one business day.
         </p>
 
         {/* Contact links */}

@@ -39,8 +39,11 @@ export default function Sidebar() {
         >
           {identity.name}
         </h1>
-        <h2 className="mt-3 text-lg md:text-xl font-medium text-lightest-slate">
-          {identity.title}
+        <h2
+          data-testid="sidebar-role"
+          className="mt-3 text-base md:text-lg font-medium text-green font-mono tracking-wide"
+        >
+          {identity.portfolioLabel}
         </h2>
         <p className="mt-4 max-w-sm leading-normal text-slate text-base">
           {identity.subtitle}
@@ -107,18 +110,6 @@ export default function Sidebar() {
         </li>
       </ul>
 
-      {/* Mobile resume button under socials */}
-      <div className="mt-8 lg:mt-10">
-        <a
-          href={identity.resumeFile}
-          target="_blank"
-          rel="noreferrer"
-          data-testid="sidebar-resume"
-          className="btn-primary"
-        >
-          View Resume
-        </a>
-      </div>
     </header>
   );
 }

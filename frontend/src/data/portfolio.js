@@ -43,7 +43,7 @@ export const portfolioData = {
       id: "solera",
       company: "Solera",
       role: "Lead Engineer — Frontend & UI Architecture",
-      period: "Nov 2023 — Present",
+      period: "2023 — Present",
       url: "https://www.solera.com",
       bullets: [
         "Lead delivery of multiple high-impact projects within Fleet & Compliance Solutions, ensuring scalability, security and alignment with client expectations.",
@@ -57,7 +57,7 @@ export const portfolioData = {
       id: "accion",
       company: "Accion Labs",
       role: "Principal Software Engineer",
-      period: "Dec 2020 — Apr 2023",
+      period: "2020 — 2023",
       url: "https://www.accionlabs.com",
       bullets: [
         "Delivered healthcare analytics and integration platforms for hospital and laboratory clients, meeting performance and security standards.",
@@ -70,7 +70,7 @@ export const portfolioData = {
       id: "ing",
       company: "ING Australia · HCL",
       role: "Technical Leader",
-      period: "Apr 2020 — Oct 2020",
+      period: "2020",
       url: "https://www.ing.com.au",
       bullets: [
         "Managed delivery of a React-based KYC compliance dashboard, adhering to ING's architectural patterns and regulatory frameworks.",
@@ -82,7 +82,7 @@ export const portfolioData = {
       id: "statestreet",
       company: "State Street Global Advisors",
       role: "UI Specialist — Emerging Leader",
-      period: "Mar 2016 — Mar 2020",
+      period: "2016 — 2020",
       url: "https://www.ssga.com",
       bullets: [
         "Delivered trading and risk dashboards using Angular and React, supporting real-time decision-making for financial stakeholders.",
@@ -94,7 +94,7 @@ export const portfolioData = {
       id: "mphasis",
       company: "Mphasis · Abbott Labs",
       role: "Web Developer",
-      period: "Jan 2014 — Jan 2016",
+      period: "2014 — 2016",
       url: "https://www.mphasis.com",
       bullets: [
         "Developed healthcare dashboards and reporting applications for Abbott Laboratories, supporting laboratory and hospital workflows.",
