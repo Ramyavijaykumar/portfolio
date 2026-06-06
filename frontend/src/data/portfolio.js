@@ -3,8 +3,9 @@ export const portfolioData = {
     name: "Ramyadevi Vijaykumar",
     firstName: "Ramyadevi",
     lastName: "Vijaykumar",
-    title: "Senior Front-End Architect",
-    subtitle: "UI Engineering Lead · UX-Focused Technical Leader",
+    title: "I build enterprise interfaces.",
+    subtitle:
+      "Senior Front-End Architect & UI Engineering Lead crafting scalable dashboards, design systems and real-time experiences for global teams.",
     portfolioLabel: "Product Design & UI Engineering Portfolio",
     years: "10+",
     location: "Bangalore, India",
@@ -14,234 +15,170 @@ export const portfolioData = {
     github: "https://github.com/Ramyavijaykumar",
     resumeFile: "/Ramyadevi_Vijaykumar_Resume.pdf",
   },
-  chips: [
-    "10+ Years Experience",
-    "React / Angular",
-    "Enterprise Applications",
-    "Dashboard Design",
-    "Design Systems",
-    "Technical Leadership",
-  ],
+
   about: {
-    overline: "About",
-    headline: "Architecting clarity into <em>complex</em> enterprise systems.",
-    body: [
-      "I am a Front-End Architecture and Engineering Leader with over 10 years of experience building enterprise applications, dashboards, workflow solutions, and scalable UI platforms.",
-      "Throughout my career, I have worked closely with product teams, designers, and stakeholders to improve user experiences while delivering robust technical solutions — bringing both an architect's rigour and a designer's eye to high-stakes products.",
-      "From healthcare interoperability and trading dashboards to real-time messaging at scale, my craft sits at the intersection of UI engineering, design thinking, and technical leadership.",
+    intro: "Hello! I'm Ramyadevi,",
+    paragraphs: [
+      "a Front-End Architecture and Engineering Leader with over a decade of experience designing and shipping enterprise applications, dashboards, workflow tools and scalable UI platforms.",
+      "My focus has been at the intersection of UI engineering, design thinking and technical leadership — working closely with product, design and architecture teams to translate complex domains (fleet operations, financial trading, healthcare interoperability) into interfaces people actually trust.",
+      "I currently lead front-end architecture at <strong>Solera</strong>, where I direct the Intelligence Center dashboard, the Enhanced Messaging chat application and the SmartDrive UI uplift. Previously I shipped trading and risk dashboards at <strong>State Street Global Advisors</strong>, KYC compliance dashboards at <strong>ING Australia</strong> via HCL, and healthcare analytics platforms at <strong>Accion Labs</strong>.",
+      "Outside roles, I recently completed an <strong>MSc in Computer Science at Coventry University</strong> — graduating with Distinction and the Course Tutor's Prize.",
     ],
-    facts: [
-      { label: "Years Practising", value: "10+" },
-      { label: "Industries", value: "FinTech · HealthTech · Fleet" },
-      { label: "Education", value: "MSc, Coventry (Distinction)" },
-      { label: "Based In", value: "Bangalore, India" },
+    skills: [
+      "React.js",
+      "TypeScript",
+      "Angular",
+      "Node.js",
+      "Java / Spring Boot",
+      "Design Systems",
+      "Tailwind / CSS",
+      "REST & GraphQL",
+      "WebSocket / Real-time",
+      "Cypress / Selenium",
     ],
   },
-  caseStudies: [
+
+  experience: [
     {
       id: "solera",
-      number: "01",
-      client: "Solera",
-      title: "Intelligence Center Dashboard",
-      tagline: "Enterprise analytics for fleet operations leadership.",
+      company: "Solera",
       role: "Lead Engineer — Frontend & UI Architecture",
-      year: "2023 — Present",
-      stack: ["React", "TypeScript", "Looker", "Tailwind", "Design Tokens"],
+      period: "Nov 2023 — Present",
+      url: "https://www.solera.com",
+      bullets: [
+        "Lead delivery of multiple high-impact projects within Fleet & Compliance Solutions, ensuring scalability, security and alignment with client expectations.",
+        "Directed the Enhanced Messaging Chat App and FedEx Tracking App — real-time apps integrating external APIs and backend systems.",
+        "Oversaw design and implementation of the Intelligence Center dashboard, including embedded Looker reporting for executive-level visibility.",
+        "Led the SmartDrive UI uplift — modernising design consistency, reusability and long-term maintainability.",
+        "Mentor engineers, run sprint planning, risk reviews and stakeholder demos; champion the Solera UX (SUX) design system across teams.",
+      ],
+    },
+    {
+      id: "accion",
+      company: "Accion Labs",
+      role: "Principal Software Engineer",
+      period: "Dec 2020 — Apr 2023",
+      url: "https://www.accionlabs.com",
+      bullets: [
+        "Delivered healthcare analytics and integration platforms for hospital and laboratory clients, meeting performance and security standards.",
+        "Designed and managed API integrations with Java services supporting data-driven workflows across client systems.",
+        "Collaborated with healthcare stakeholders to align delivery with interoperability standards — HL7 / EHR / PM workflows.",
+        "Integrated Cypress and Selenium automated testing into CI/CD pipelines, reducing release risk and lifting QA quality.",
+      ],
+    },
+    {
+      id: "ing",
+      company: "ING Australia · HCL",
+      role: "Technical Leader",
+      period: "Apr 2020 — Oct 2020",
+      url: "https://www.ing.com.au",
+      bullets: [
+        "Managed delivery of a React-based KYC compliance dashboard, adhering to ING's architectural patterns and regulatory frameworks.",
+        "Coordinated sprint planning, project tracking and technical reviews to keep delivery aligned with stakeholder expectations.",
+        "Facilitated peer code reviews and architecture discussions, improving overall development quality.",
+      ],
+    },
+    {
+      id: "statestreet",
+      company: "State Street Global Advisors",
+      role: "UI Specialist — Emerging Leader",
+      period: "Mar 2016 — Mar 2020",
+      url: "https://www.ssga.com",
+      bullets: [
+        "Delivered trading and risk dashboards using Angular and React, supporting real-time decision-making for financial stakeholders.",
+        "Led modernisation of legacy applications, introducing reusable modules and improving performance, scalability and maintainability.",
+        "Coordinated with business analysts and product owners to align technical delivery with compliance and operational requirements.",
+      ],
+    },
+    {
+      id: "mphasis",
+      company: "Mphasis · Abbott Labs",
+      role: "Web Developer",
+      period: "Jan 2014 — Jan 2016",
+      url: "https://www.mphasis.com",
+      bullets: [
+        "Developed healthcare dashboards and reporting applications for Abbott Laboratories, supporting laboratory and hospital workflows.",
+        "Migrated Oracle Forms into modern, secure Web UIs — improving usability for clinical and operational staff.",
+        "Exposure to healthcare interoperability concepts (HL7 standards, EHR / PM workflows).",
+      ],
+    },
+  ],
+
+  featuredProjects: [
+    {
+      id: "solera-ic",
+      title: "Solera Intelligence Center",
+      tagline: "Enterprise Analytics Dashboard",
+      description:
+        "A unified analytics surface for Fleet & Compliance Solutions — collapsing multiple data sources into one operational view. Operations teams, managers and executives use it to track KPIs, drill into incidents and run executive reporting through embedded Looker dashboards. I led the information architecture, the reusable component layer and the cross-team rollout.",
+      tech: ["React", "TypeScript", "Looker", "Tailwind", "Design Tokens"],
       image:
         "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwZGFzaGJvYXJkJTIwYWJzdHJhY3QlMjB1aXxlbnwwfHx8fDE3ODA3NzEzMjB8MA&ixlib=rb-4.1.0&q=85",
-      problem: {
-        title: "Enterprise Analytics Dashboard",
-        challenge:
-          "Operations, managers and executives juggled multiple data sources, complex reporting flows and poor visibility into KPIs across fleet and compliance systems.",
-        users: ["Operations teams", "Managers", "Executives"],
-      },
-      approach: [
-        "Requirements Gathering",
-        "Information Architecture",
-        "Dashboard Layout",
-        "Reusable Components",
-        "Development",
-        "Feedback & Iteration",
-      ],
-      approachNarrative:
-        "I led the team through a structured loop — interrogating KPIs with stakeholders, drawing tight information hierarchies, then translating those hierarchies into a reusable dashboard kit. Every chart, filter and table earned its place by mapping to a real decision a user had to make.",
-      solution: [
-        "Modular filter system with persisted segments and quick-pivots",
-        "Charts and tables sharing a single data-source abstraction",
-        "Drill-down from KPI tile → detail view → exportable record",
-        "Looker dashboards embedded into the Intelligence Center for executive reporting",
-      ],
-      impact: [
-        "Reduced navigation complexity across reporting screens",
-        "Improved reporting visibility for executive stakeholders",
-        "Reusable dashboard components adopted by adjacent teams",
-        "Faster, more confident operational decision-making",
-      ],
+      links: [],
+      year: "2023 — Present",
     },
     {
       id: "messaging",
-      number: "02",
-      client: "Solera · Internal Platform",
-      title: "Enhanced Messaging Chat Application",
-      tagline: "Real-time communication for internal operations at scale.",
-      role: "Lead Engineer — Frontend",
-      year: "2024",
-      stack: ["React", "WebSocket", "Redux", "Node.js", "REST APIs"],
+      title: "Enhanced Messaging Chat",
+      tagline: "Real-time communication at scale",
+      description:
+        "A real-time messaging platform for internal teams and operations staff at Solera. The legacy flow struggled with message tracking, notification noise and scalability under load. I led the UX-engineering work — calm notification hierarchy, threaded conversations, resilient real-time updates with optimistic UI, and recoverable error states for high-stakes ops workflows.",
+      tech: ["React", "Redux", "WebSocket", "Node.js", "REST"],
       image:
         "https://images.pexels.com/photos/27141317/pexels-photo-27141317.jpeg",
-      problem: {
-        title: "Real-time communication platform",
-        challenge:
-          "Internal teams and operations staff needed reliable, traceable communication — but the legacy flow struggled with message tracking, notification noise and scalability under load.",
-        users: ["Internal teams", "Operations staff"],
-      },
-      approach: [
-        "User Journey Mapping",
-        "Notification Hierarchy",
-        "Search Usability",
-        "Message Grouping",
-        "Real-time Architecture",
-        "Error & Empty States",
-      ],
-      approachNarrative:
-        "This was UX work — even though no one called it that. I mapped real workflows where a single missed message could escalate. We engineered the conversation list, search and notification hierarchy as a single, calm system, not a feature list.",
-      solution: [
-        "Threaded chat layout with calm read/unread visual rhythm",
-        "Smart notification grouping, with priority surfaces",
-        "Resilient real-time updates with optimistic UI",
-        "Clear error handling and recovery surfaces for ops teams",
-      ],
-      impact: [
-        "Faster operational response times across internal teams",
-        "Notification volume tamed without losing critical signals",
-        "Reusable real-time patterns adopted by other product squads",
-      ],
+      links: [],
+      year: "2024",
     },
     {
-      id: "trading",
-      number: "03",
-      client: "State Street Global Advisors",
+      id: "statestreet-trading",
       title: "Trading & Risk Dashboards",
-      tagline: "Information-dense workstations for traders and analysts.",
-      role: "UI Specialist — Emerging Leader",
-      year: "2016 — 2020",
-      stack: ["Angular", "React", "Redux", "RxJS", "Real-time Streams"],
+      tagline: "Information-dense workstations for traders",
+      description:
+        "Trading and risk dashboards for State Street Global Advisors — built for traders and analysts who needed to act on extremely dense, fast-moving financial data. I sat with traders, watched them work, and rebuilt the screen around the decisions they actually made: virtualised tables, deterministic real-time refresh, hierarchy that separates exceptions from baseline, and a reusable trading component library that powered downstream releases.",
+      tech: ["Angular", "React", "Redux", "RxJS", "Real-time Streams"],
       image:
         "https://images.unsplash.com/photo-1763718528755-4bca23f82ac3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwZGFzaGJvYXJkJTIwYWJzdHJhY3QlMjB1aXxlbnwwfHx8fDE3ODA3NzEzMjB8MA&ixlib=rb-4.1.0&q=85",
-      problem: {
-        title: "Large amounts of financial data",
-        challenge:
-          "Traders and analysts had to act on extremely dense, fast-moving data. The existing interface buckled under data density, real-time updates and performance demands.",
-        users: ["Traders", "Analysts"],
-      },
-      approach: [
-        "Domain Workshops with Traders",
-        "Workflow Optimization",
-        "Information Hierarchy",
-        "Performance-First UI",
-        "Reusable Trading Modules",
-      ],
-      approachNarrative:
-        "I sat with traders, watched them work, and rebuilt the screen around the decisions they actually made. Reusable modules replaced bespoke pages — a quiet move that paid off in every release after.",
-      solution: [
-        "High-density tables with virtualised rendering and pinned summaries",
-        "Real-time price and risk panels with deterministic refresh strategy",
-        "Clear visual hierarchy separating exception data from baseline data",
-        "Modernised legacy modules into a reusable trading component library",
-      ],
-      impact: [
-        "Improved performance and scalability across trading screens",
-        "Reusable modules accelerated downstream delivery",
-        "Tighter alignment between UI and compliance / operational rules",
-      ],
+      links: [],
+      year: "2016 — 2020",
     },
   ],
-  designSystems: {
-    overline: "Section · 04",
-    title: "Building Consistent User Experiences",
-    intro:
-      "Design systems are the quiet infrastructure behind every interface I've shipped. Even when the visual system originated with designers, my contribution has been to make it real — codified, accessible, scalable and adopted.",
-    pillars: [
-      {
-        title: "Reusable Components",
-        body: "Component libraries with token-driven theming, predictable APIs and documented usage patterns adopted across enterprise products.",
-      },
-      {
-        title: "Common Patterns",
-        body: "Layout, navigation, filtering and data visualisation patterns codified so every squad ships the same UX language without re-inventing it.",
-      },
-      {
-        title: "Shared Styles",
-        body: "Typography, spacing and colour systems expressed as tokens, wired into Tailwind and component primitives for consistency at scale.",
-      },
-      {
-        title: "Accessibility",
-        body: "Focus management, semantic structure and contrast baked in — not bolted on. Components that are accessible by default, not by exception.",
-      },
-      {
-        title: "Responsive Design",
-        body: "Layouts that scale gracefully across enterprise workstation, laptop and tablet — never a desktop-only afterthought.",
-      },
-    ],
-  },
-  leadership: {
-    overline: "Section · 05",
-    title: "Leading Cross-Functional Teams",
-    intro:
-      "Engineering leadership is, at its core, a translation craft — between product, design, architecture and engineering, between business intent and shipped reality.",
-    columns: [
-      {
-        label: "Collaborate with",
-        items: ["Product Managers", "Developers", "QA Engineers", "Architects", "UX Teams"],
-      },
-      {
-        label: "Practices",
-        items: [
-          "Sprint planning & roadmap shaping",
-          "Mentoring & technical 1:1s",
-          "Architecture & code reviews",
-          "Stakeholder & client communication",
-          "Risk, escalation and conflict resolution",
-        ],
-      },
-    ],
-  },
-  ai: {
-    overline: "Section · 06",
-    title: "AI & Automation",
-    intro:
-      "I build interfaces that respect the operator. AI and automation are most powerful when they disappear into a workflow — quietly removing friction, not adding noise.",
-    points: [
-      {
-        title: "Automation Workflows",
-        body: "Designed and shipped CI/CD automation, automated regression with Cypress and Selenium, and process-level automations that reduced release risk.",
-      },
-      {
-        title: "Dashboard Automation",
-        body: "KPI surfaces that update themselves: alerts, anomaly highlights and exception-first layouts that bring the user straight to what changed.",
-      },
-      {
-        title: "AI-Assisted UX",
-        body: "Exploring assistive UX patterns — suggestion surfaces, summarisation cards and natural-language filters — designed to augment, never replace, expert users.",
-      },
-      {
-        title: "Productivity Lifts",
-        body: "Composable templates, generation-aware components and developer ergonomics that compound across teams.",
-      },
-    ],
-  },
-  experience: [
-    { company: "Solera", role: "Lead Engineer — Frontend & UI Architecture", period: "2023 — Present" },
-    { company: "Accion Labs", role: "Principal Software Engineer", period: "2020 — 2023" },
-    { company: "ING Australia · HCL", role: "Technical Leader", period: "2020" },
-    { company: "State Street Global Advisors", role: "UI Specialist — Emerging Leader", period: "2016 — 2020" },
-    { company: "Mphasis · Abbott Labs", role: "Web Developer", period: "2014 — 2016" },
-    { company: "SPI Global", role: "Software Engineer", period: "2013" },
+
+  otherProjects: [
+    {
+      title: "ING KYC Compliance Dashboard",
+      description:
+        "React-based KYC dashboard for ING Australia, aligned to internal architectural patterns and regulatory frameworks.",
+      tech: ["React", "Redux", "TypeScript"],
+    },
+    {
+      title: "Healthcare Analytics Platforms",
+      description:
+        "Hospital & laboratory analytics platforms with HL7 / EHR exposure; designed Java API integrations and CI-driven test coverage.",
+      tech: ["React", "Java", "Cypress", "Selenium"],
+    },
+    {
+      title: "Abbott Labs Reporting Suite",
+      description:
+        "Migrated Oracle Forms into modern, secure web UIs for clinical and operational staff at Abbott Laboratories.",
+      tech: ["JavaScript", "HTML5", "Web UI"],
+    },
+    {
+      title: "FedEx Tracking Application",
+      description:
+        "Real-time tracking application within the Solera ecosystem, integrating external carrier APIs with operational UI.",
+      tech: ["React", "REST APIs", "Real-time"],
+    },
+    {
+      title: "SmartDrive UI Uplift",
+      description:
+        "Design-system led modernisation of the SmartDrive front-end — consistency, reusability and long-term maintainability.",
+      tech: ["React", "Design Tokens", "Tailwind"],
+    },
+    {
+      title: "Trading Component Library",
+      description:
+        "Reusable trading component library at State Street — virtualised tables, charts and risk panels adopted by multiple squads.",
+      tech: ["Angular", "RxJS", "Modules"],
+    },
   ],
-  closing: {
-    overline: "Why GOC",
-    headline: "A portfolio built for <em>scalable tools</em> and <em>operational</em> excellence.",
-    body:
-      "My background combines UI engineering, enterprise application design, technical leadership, dashboard development and user-focused problem solving. I am excited about opportunities to create scalable tools and automation solutions that improve operational efficiency and user experience.",
-  },
 };

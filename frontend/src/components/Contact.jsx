@@ -10,12 +10,11 @@ import {
   PaperPlaneTilt,
 } from "@phosphor-icons/react";
 import { portfolioData } from "../data/portfolio";
-import Reveal from "./Reveal";
 
 const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
 
 export default function Contact() {
-  const { identity, closing } = portfolioData;
+  const { identity } = portfolioData;
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
   const [loading, setLoading] = useState(false);
 
@@ -47,173 +46,142 @@ export default function Contact() {
     <section
       id="contact"
       data-testid="contact-section"
-      className="relative py-24 md:py-36 border-t border-[#D9D4C7]/60"
+      aria-label="Contact"
+      className="mb-12 scroll-mt-16 lg:scroll-mt-24"
     >
-      <div className="max-w-[1400px] mx-auto px-6 md:px-12">
-        {/* Closing */}
-        <div className="grid grid-cols-12 gap-8 md:gap-16 mb-20 md:mb-28">
-          <div className="col-span-12 md:col-span-5">
-            <Reveal>
-              <span className="overline">{closing.overline}</span>
-              <h2
-                className="headline text-4xl md:text-5xl lg:text-6xl mt-6"
-                dangerouslySetInnerHTML={{ __html: closing.headline }}
+      <div className="sticky top-0 z-20 -mx-6 mb-4 w-screen bg-navy/75 px-6 py-5 backdrop-blur lg:sr-only lg:relative lg:top-auto lg:mx-auto lg:w-full lg:px-0 lg:py-0 lg:opacity-0">
+        <h2 className="text-sm font-bold uppercase tracking-widest text-lightest-slate lg:sr-only">
+          Contact
+        </h2>
+      </div>
+
+      <div>
+        <p className="font-mono text-sm text-green mb-3">04. What&apos;s Next?</p>
+        <h2 className="text-3xl md:text-4xl font-bold text-lightest-slate mb-4">
+          Get In Touch
+        </h2>
+        <p className="text-slate text-base leading-relaxed max-w-xl mb-8">
+          I&apos;m currently open to senior front-end architecture, UI engineering
+          leadership and dashboard-heavy product roles. Whether you have a
+          question, a role, or just want to say hello — my inbox is open.
+        </p>
+
+        {/* Contact links */}
+        <ul className="space-y-4 mb-10">
+          <li className="flex items-center gap-3">
+            <EnvelopeSimple size={18} className="text-green" />
+            <a
+              href={`mailto:${identity.email}`}
+              data-testid="contact-email"
+              className="inline-link text-sm"
+            >
+              {identity.email}
+            </a>
+          </li>
+          <li className="flex items-center gap-3">
+            <Phone size={18} className="text-green" />
+            <a
+              href={`tel:${identity.phone.replace(/\s+/g, "")}`}
+              data-testid="contact-phone"
+              className="inline-link text-sm"
+            >
+              {identity.phone}
+            </a>
+          </li>
+          <li className="flex items-center gap-3">
+            <LinkedinLogo size={18} className="text-green" />
+            <a
+              href={identity.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              data-testid="contact-linkedin"
+              className="inline-link text-sm"
+            >
+              /in/RamyadeviVijaykumar
+            </a>
+          </li>
+          <li className="flex items-center gap-3">
+            <GithubLogo size={18} className="text-green" />
+            <a
+              href={identity.github}
+              target="_blank"
+              rel="noreferrer"
+              data-testid="contact-github"
+              className="inline-link text-sm"
+            >
+              /Ramyavijaykumar
+            </a>
+          </li>
+          <li className="flex items-center gap-3">
+            <MapPin size={18} className="text-green" />
+            <span className="text-light-slate text-sm">{identity.location}</span>
+          </li>
+        </ul>
+
+        {/* Form */}
+        <form
+          onSubmit={onSubmit}
+          data-testid="contact-form"
+          className="bg-light-navy/40 border border-lightest-navy/60 rounded p-6 md:p-8"
+        >
+          <h3 className="text-lightest-slate font-semibold text-lg mb-5">
+            Send a quick message
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5">
+            <div>
+              <label className="field-label">Name</label>
+              <input
+                data-testid="contact-name-input"
+                value={form.name}
+                onChange={update("name")}
+                placeholder="Your full name"
+                className="field-input"
               />
-            </Reveal>
+            </div>
+            <div>
+              <label className="field-label">Email</label>
+              <input
+                data-testid="contact-email-input"
+                type="email"
+                value={form.email}
+                onChange={update("email")}
+                placeholder="you@company.com"
+                className="field-input"
+              />
+            </div>
           </div>
-          <div className="col-span-12 md:col-span-6 md:col-start-7">
-            <Reveal delay={100}>
-              <p className="text-lg md:text-xl leading-relaxed text-[#3a3a3a] font-light">
-                {closing.body}
-              </p>
-            </Reveal>
+          <div className="mb-5">
+            <label className="field-label">Subject</label>
+            <input
+              data-testid="contact-subject-input"
+              value={form.subject}
+              onChange={update("subject")}
+              placeholder="What is this about?"
+              className="field-input"
+            />
           </div>
-        </div>
-
-        {/* Form + Info */}
-        <div className="grid grid-cols-12 gap-8 md:gap-16">
-          <div className="col-span-12 md:col-span-5">
-            <Reveal>
-              <span className="overline">Contact · 07</span>
-              <h3 className="headline text-3xl md:text-4xl mt-3 mb-6">
-                Let&apos;s talk about the next chapter.
-              </h3>
-
-              <ul className="space-y-5 mt-8">
-                <li className="flex items-start gap-4">
-                  <EnvelopeSimple size={20} className="text-olive mt-1" />
-                  <a
-                    href={`mailto:${identity.email}`}
-                    data-testid="contact-email"
-                    className="link-underline text-ink"
-                  >
-                    {identity.email}
-                  </a>
-                </li>
-                <li className="flex items-start gap-4">
-                  <Phone size={20} className="text-olive mt-1" />
-                  <a
-                    href={`tel:${identity.phone.replace(/\s+/g, "")}`}
-                    data-testid="contact-phone"
-                    className="link-underline text-ink"
-                  >
-                    {identity.phone}
-                  </a>
-                </li>
-                <li className="flex items-start gap-4">
-                  <LinkedinLogo size={20} className="text-olive mt-1" />
-                  <a
-                    href={identity.linkedin}
-                    target="_blank"
-                    rel="noreferrer"
-                    data-testid="contact-linkedin"
-                    className="link-underline text-ink"
-                  >
-                    /in/RamyadeviVijaykumar
-                  </a>
-                </li>
-                <li className="flex items-start gap-4">
-                  <GithubLogo size={20} className="text-olive mt-1" />
-                  <a
-                    href={identity.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    data-testid="contact-github"
-                    className="link-underline text-ink"
-                  >
-                    /Ramyavijaykumar
-                  </a>
-                </li>
-                <li className="flex items-start gap-4">
-                  <MapPin size={20} className="text-olive mt-1" />
-                  <span className="text-ink">{identity.location}</span>
-                </li>
-              </ul>
-
-              <a
-                href={identity.resumeFile}
-                download
-                data-testid="contact-resume-download"
-                className="btn-secondary mt-10"
-              >
-                Download Resume (PDF)
-              </a>
-            </Reveal>
+          <div className="mb-6">
+            <label className="field-label">Message</label>
+            <textarea
+              data-testid="contact-message-input"
+              value={form.message}
+              onChange={update("message")}
+              rows={5}
+              placeholder="Tell me about the role, team or project..."
+              className="field-input resize-none"
+            />
           </div>
-
-          <div className="col-span-12 md:col-span-6 md:col-start-7">
-            <Reveal delay={120}>
-              <form
-                onSubmit={onSubmit}
-                data-testid="contact-form"
-                className="bg-white border border-[#D9D4C7] p-8 md:p-10"
-              >
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
-                  <Field
-                    label="Name"
-                    testid="contact-name-input"
-                    value={form.name}
-                    onChange={update("name")}
-                    placeholder="Your full name"
-                  />
-                  <Field
-                    label="Email"
-                    type="email"
-                    testid="contact-email-input"
-                    value={form.email}
-                    onChange={update("email")}
-                    placeholder="you@company.com"
-                  />
-                </div>
-                <Field
-                  label="Subject"
-                  testid="contact-subject-input"
-                  value={form.subject}
-                  onChange={update("subject")}
-                  placeholder="What is this about?"
-                  className="mb-6"
-                />
-                <div className="mb-6">
-                  <label className="overline block mb-2">Message</label>
-                  <textarea
-                    data-testid="contact-message-input"
-                    value={form.message}
-                    onChange={update("message")}
-                    rows={6}
-                    placeholder="Tell me about the role, team or project..."
-                    className="w-full bg-bone/50 border border-[#D9D4C7] px-4 py-3 text-ink font-sans text-base focus:outline-none focus:border-ink transition-colors resize-none"
-                  />
-                </div>
-                <button
-                  type="submit"
-                  data-testid="contact-submit"
-                  disabled={loading}
-                  className="btn-primary w-full md:w-auto disabled:opacity-60"
-                >
-                  {loading ? "Sending…" : "Send Message"}
-                  <PaperPlaneTilt size={14} weight="bold" />
-                </button>
-              </form>
-            </Reveal>
-          </div>
-        </div>
+          <button
+            type="submit"
+            data-testid="contact-submit"
+            disabled={loading}
+            className="btn-primary disabled:opacity-60"
+          >
+            {loading ? "Sending…" : "Send Message"}
+            <PaperPlaneTilt size={14} weight="bold" />
+          </button>
+        </form>
       </div>
     </section>
-  );
-}
-
-function Field({ label, testid, value, onChange, placeholder, type = "text", className = "" }) {
-  return (
-    <div className={className}>
-      <label className="overline block mb-2">{label}</label>
-      <input
-        data-testid={testid}
-        type={type}
-        value={value}
-        onChange={onChange}
-        placeholder={placeholder}
-        className="w-full bg-bone/50 border border-[#D9D4C7] px-4 py-3 text-ink font-sans text-base focus:outline-none focus:border-ink transition-colors"
-      />
-    </div>
   );
 }

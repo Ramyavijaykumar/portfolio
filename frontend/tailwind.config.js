@@ -5,8 +5,7 @@ module.exports = {
   theme: {
     extend: {
       fontFamily: {
-        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        sans: ['"Outfit"', 'system-ui', 'sans-serif'],
+        sans: ['"Inter"', 'system-ui', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'monospace'],
       },
       colors: {
@@ -22,24 +21,19 @@ module.exports = {
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',
         ring: 'hsl(var(--ring))',
-        bone: '#F7F5F0',
-        clay: '#8C7A6B',
-        olive: '#4A5240',
-        ink: '#1A1A1A',
+        navy: '#0a192f',
+        'light-navy': '#112240',
+        'lightest-navy': '#233554',
+        slate: '#8892b0',
+        'light-slate': '#a8b2d1',
+        'lightest-slate': '#ccd6f6',
+        white: '#e6f1ff',
+        green: '#64ffda',
       },
       borderRadius: {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
-      },
-      keyframes: {
-        'fade-up': {
-          '0%': { opacity: '0', transform: 'translateY(24px)' },
-          '100%': { opacity: '1', transform: 'translateY(0)' },
-        },
-      },
-      animation: {
-        'fade-up': 'fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both',
       },
     },
   },

@@ -1,67 +1,66 @@
-import { useEffect } from "react";
-import axios from "axios";
+import { useEffect, useRef } from "react";
 import { Toaster } from "sonner";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
-import Nav from "./components/Nav";
-import Hero from "./components/Hero";
+import Sidebar from "./components/Sidebar";
 import About from "./components/About";
-import CaseStudy from "./components/CaseStudy";
-import DesignSystems from "./components/DesignSystems";
-import Leadership from "./components/Leadership";
-import AIAutomation from "./components/AIAutomation";
+import Experience from "./components/Experience";
+import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import { portfolioData } from "./data/portfolio";
 
-const API = `${process.env.REACT_APP_BACKEND_URL}/api`;
+function CursorGlow() {
+  const ref = useRef(null);
 
-function HomePage() {
   useEffect(() => {
-    // Lightweight ping so the backend wakes up; ignore errors silently.
-    axios.get(`${API}/`).catch(() => {});
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) return;
+    const el = ref.current;
+    if (!el) return;
+    const onMove = (e) => {
+      el.style.background = `radial-gradient(600px at ${e.clientX}px ${e.clientY}px, rgba(29, 78, 216, 0.10), transparent 80%)`;
+    };
+    window.addEventListener("mousemove", onMove);
+    return () => window.removeEventListener("mousemove", onMove);
   }, []);
 
   return (
-    <div className="bg-bone min-h-screen text-ink">
-      <Nav resumeFile={portfolioData.identity.resumeFile} />
-      <main>
-        <Hero />
-        <About />
-        <section id="work" data-testid="work-section">
-          <div className="max-w-[1400px] mx-auto px-6 md:px-12 pt-24 md:pt-32 border-t border-[#D9D4C7]/60">
-            <div className="flex items-end justify-between mb-2">
-              <span className="overline">Section · 02</span>
-              <span className="overline hidden md:inline">3 Case Studies</span>
-            </div>
-            <h2 className="headline text-4xl md:text-6xl lg:text-7xl max-w-4xl">
-              Selected <em className="italic text-olive">work.</em>
-            </h2>
-            <p className="mt-6 max-w-2xl text-lg text-[#3a3a3a]">
-              Three projects that illustrate how I approach enterprise UI —
-              from analytics dashboards to real-time messaging and information-dense
-              trading workstations.
-            </p>
-          </div>
-          {portfolioData.caseStudies.map((cs, idx) => (
-            <CaseStudy key={cs.id} data={cs} index={idx} />
-          ))}
-        </section>
-        <DesignSystems />
-        <Leadership />
-        <AIAutomation />
-        <Contact />
-      </main>
-      <Footer />
+    <div
+      ref={ref}
+      aria-hidden="true"
+      className="pointer-events-none fixed inset-0 z-30 transition duration-300 hidden lg:block"
+    />
+  );
+}
+
+function HomePage() {
+  return (
+    <div className="min-h-screen bg-navy text-slate antialiased selection:bg-lightest-navy selection:text-lightest-slate">
+      <CursorGlow />
+      <div className="mx-auto min-h-screen max-w-screen-xl px-6 py-12 font-sans md:px-12 md:py-20 lg:px-24 lg:py-0">
+        <div className="lg:flex lg:justify-between lg:gap-4">
+          <Sidebar />
+
+          <main id="content" className="pt-24 lg:w-1/2 lg:py-24">
+            <About />
+            <Experience />
+            <Projects />
+            <Contact />
+            <Footer />
+          </main>
+        </div>
+      </div>
+
       <Toaster
         position="bottom-right"
         toastOptions={{
           style: {
-            background: "#1A1A1A",
-            color: "#F7F5F0",
-            border: "1px solid #333",
-            borderRadius: 0,
-            fontFamily: "Outfit, sans-serif",
+            background: "#112240",
+            color: "#ccd6f6",
+            border: "1px solid #233554",
+            borderRadius: "4px",
+            fontFamily: "Inter, sans-serif",
+            fontSize: "0.9rem",
           },
         }}
       />
